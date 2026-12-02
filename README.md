@@ -1,5 +1,7 @@
 # LaporWarga FE
 
+eksperimen dengan typescript
+
 Platform web responsif untuk pelaporan kerusakan infrastruktur dan fasilitas umum lingkungan secara digital, transparan, dan terdokumentasi.
 
 ## Teknologi Utama
